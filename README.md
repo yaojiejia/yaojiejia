@@ -8,11 +8,6 @@ efficiently, and how the tooling ecosystem around them evolves day to day.
 
 ### 🔭 What I'm working on
 
-- **[alex-radar](https://github.com/yaojiejia/agents-radar)**: an automated daily radar for
-  the AI open-source ecosystem. A GitHub Actions pipeline scans 16 repos (Claude Code, Codex,
-  vLLM, SGLang, Ollama, ...) plus ArXiv, Hacker News, and GitHub Trending every night, and
-  publishes data-driven digests with LLM-written summaries.
-  **📡 Read it live → [yaojiejia.github.io/agents-radar](https://yaojiejia.github.io/agents-radar/)**
 - **[nanoinfer](https://github.com/yaojiejia/nanoinfer)**: a minimal LLM inference engine,
   built to understand serving from first principles.
 - **[AIBrix](https://github.com/vllm-project/aibrix)**: contributing to the vLLM project's
