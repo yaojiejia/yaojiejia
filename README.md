@@ -1,7 +1,7 @@
 
 ## Hi, I'm Alex 👋
 
-CS @ NYU · previously @ TikTok, Scale AI, Google Summer of Code, and Trepp.
+CS @ NYU · previously @ TikTok, Scale AI, Google Summer of Code, and Trepp
 
 I'm interested in **LLM inference infrastructure and AI agents**: how models get served
 efficiently, and how the tooling ecosystem around them evolves day to day.
