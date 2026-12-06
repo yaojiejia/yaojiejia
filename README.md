@@ -8,8 +8,8 @@ efficiently, and how the tooling ecosystem around them evolves day to day.
 
 ### 🔭 What I'm working on
 
-- **[Semantic Router](https://github.com/vllm-project/semantic-router)**: contributing to a
-  programmable Mixture-of-Models router for heterogeneous LLM inference.
+- **[Semantic Router](https://github.com/vllm-project/semantic-router)**: contributing and mainly **reviewing** to a
+  programmable Mixture-of-Models router for heterogeneous LLM inference. 
 - **[nanoinfer](https://github.com/yaojiejia/nanoinfer)**: a minimal LLM inference engine,
   built to understand serving from first principles.
 - **[AIBrix](https://github.com/vllm-project/aibrix)**: contributing to the vLLM project's
