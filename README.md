@@ -14,9 +14,6 @@ efficiently, and how the tooling ecosystem around them evolves day to day.
   built to understand serving from first principles.
 - **[AIBrix](https://github.com/vllm-project/aibrix)**: contributing to the vLLM project's
   cost-efficient, pluggable infrastructure layer for GenAI inference.
-- **[Hermes Agent](https://github.com/nousresearch/hermes-agent)**: contributing to
-  NousResearch's personal AI agent that grows with you.
-
 
 ### 📫 Reach me
 
